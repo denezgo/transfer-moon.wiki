@@ -1,4 +1,4 @@
-When you are click `sign in` button, the WP device `POST`s `discoveryservice.windowsphone.com/manifest` with WWW-Form body and waiting of XML body. It using `Nexus` protocol (what it is?).
+When you are click `sign in` button, the WP device `POST`s `discoveryservice.windowsphone.com/manifest` with WWW-Form body and waiting of XML body, using `Nexus` protocol (what it is?).
 ```
 >>> POST discoveryservice.windowsphone.com/manifest
 (headers) {

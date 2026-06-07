@@ -1,0 +1,1 @@
+For educational purposes and personal use only. The author is not responsible for any device issues or data loss. Modification is at your own risk.

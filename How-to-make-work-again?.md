@@ -5,6 +5,6 @@ you need to make your ca cert trustable for WP
 3. Go to `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\SystemCertificates\ROOT\Certificates\` (if you use `regedit.exe` on the PC, you need to replace `SOFTWARE` to your imported hive name)
 4. Find your certificate (take SHA1 fingerprint of your CA)
 5. Export the certificate folder (not `Blob` registry!)
-6. Edit your `.reg` file and clone your `Blob` registry to `...\SystemCertificates\AuthRoot\Certificates\` and `...\SystemCertificates\Windows Live ID Token Issuer\Certificates\` and save
+6. Edit your `.reg` file and clone your certificate folder to `...\SystemCertificates\AuthRoot\Certificates\` and `...\SystemCertificates\Windows Live ID Token Issuer\Certificates\` and save
 7. Import editied `.reg` file
 8. Ready

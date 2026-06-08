@@ -27,5 +27,6 @@ When you are click `sign in` button, the WP device `POST`s `discoveryservice.win
   HomeOperatorNumericName: <Name or empty, if no SIM in the phone>
 }
 ```
-I dont know what server should return. ;( THIS IS RETURNING ONLY THIS ON MY PHONE😭 <br />
+I dont know what server should return. ;( IT IS RETURNING ONLY THIS ON MY PHONE😭 <br />
 <img width="384" height="338" alt="изображение" src="https://github.com/user-attachments/assets/ac72e980-44fa-446e-abe2-aab73087bffc" />
+May server should return endpoints? Idk ;/

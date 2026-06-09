@@ -1,4 +1,4 @@
-WP device sometimes `POST`s `https://devicecertificateservice.windowsphone.com/certificaterequest` to get phone certificate.
+WP device sometimes `POST`s `https://devicecertificateservice.windowsphone.com/certificaterequest` to get phone certificate. Probably, it is very simillar to [`dcs.windowsphone.net/dcs/certificaterequest`](https://github.com/ReLiveWP/ReLiveWP/blob/main/docs/known_domains.md#dcswindowsphonenet).
 ```
 >>> POST devicecertificateservice.windowsphone.com/certificaterequest
 (headers) {

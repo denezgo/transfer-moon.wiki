@@ -27,6 +27,18 @@ When you are click `sign in` button, the WP device `POST`s `discoveryservice.win
   HomeOperatorNumericName: <Name or empty, if no SIM in the phone>
 }
 ```
-I dont know what server should return. ;( IT IS RETURNING ONLY THIS ON MY PHONE😭 <br />
-<img width="384" height="338" alt="изображение" src="https://github.com/user-attachments/assets/ac72e980-44fa-446e-abe2-aab73087bffc" />
-May server should return endpoints? Idk ;/
+Server should return this: (may not this, idk, not checked)
+```<<< 200 OK
+<?xml version="1.0" encoding="utf-8" ?>
+<ClientManifest
+    Timestamp="2012-03-14T12:35:12Z"
+    xmlns="http://schemas.microsoft.com/Wps/2011/Nexus/ClientManifest" 
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Endpoints>
+    <Endpoint Moniker="Wps.Dcs.ActivationService" BaseUri="https://devicecertificateservice.windowsphone.com/" TimeToLive="P1D"/>
+    <Endpoint Moniker="WPComFamilyRoomP" BaseUri="https://www.windowsphone.com/" TimeToLive="P1D"/>
+    <Endpoint Moniker="WPComLocationShareP" BaseUri="https://www.windowsphone.com/" TimeToLive="P1D"/>
+  </Endpoints>
+</ClientManifest>
+``` (i stealed this from windows 8 discord: https://discord.com/channels/1279105512025362587/1322902402235371562/1503116419825533009)

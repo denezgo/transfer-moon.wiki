@@ -1,4 +1,4 @@
-When you are click `sign in` button, the WP device `POST`s `discoveryservice.windowsphone.com/manifest` with WWW-Form body and waiting of XML body, using `Nexus` protocol (what it is?).
+When you are click `sign in` button, the WP device `POST`s `discoveryservice.windowsphone.com/manifest` with WWW-Form body and waiting of XML body.
 ```
 >>> POST discoveryservice.windowsphone.com/manifest
 (headers) {
@@ -28,7 +28,8 @@ When you are click `sign in` button, the WP device `POST`s `discoveryservice.win
 }
 ```
 Server should return this: (may not this, idk, not checked)
-```<<< 200 OK
+```
+<<< 200 OK
 <?xml version="1.0" encoding="utf-8" ?>
 <ClientManifest
     Timestamp="2012-03-14T12:35:12Z"

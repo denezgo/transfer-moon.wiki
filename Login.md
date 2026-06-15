@@ -42,5 +42,5 @@ Server should return this: (may not this, idk, not checked)
     <Endpoint Moniker="WPComLocationShareP" BaseUri="https://www.windowsphone.com/" TimeToLive="P1D"/>
   </Endpoints>
 </ClientManifest>
-
-``` (i stealed this from windows 8 discord: https://discord.com/channels/1279105512025362587/1322902402235371562/1503116419825533009)
+```
+(i stealed this from windows 8 discord: https://discord.com/channels/1279105512025362587/1322902402235371562/1503116419825533009)

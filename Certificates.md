@@ -1,4 +1,4 @@
-WP device sometimes `POST`s `https://devicecertificateservice.windowsphone.com/certificaterequest` to get phone certificate. Probably, it is very simillar to [`dcs.windowsphone.net/dcs/certificaterequest`](https://github.com/ReLiveWP/ReLiveWP/blob/main/docs/known_domains.md#dcswindowsphonenet).
+WP device sometimes `POST`s `https://devicecertificateservice.windowsphone.com/certificaterequest` to get phone certificate.
 ```
 >>> POST devicecertificateservice.windowsphone.com/certificaterequest
 (headers) {
@@ -17,3 +17,4 @@ WP device sometimes `POST`s `https://devicecertificateservice.windowsphone.com/c
 }
 <body is pkcs10 csr>
 ```
+The server sends generated certificate. It is simillar to [`dcs.windowsphone.net/dcs/certificaterequest`](https://github.com/ReLiveWP/ReLiveWP/blob/main/docs/known_domains.md#dcswindowsphonenet). [See this certificate generation code](https://github.com/ReLiveWP/ReLiveWP/blob/main/ReLiveWP.Backend.DeviceRegistration/Certificates/WP7CertificateService.cs).

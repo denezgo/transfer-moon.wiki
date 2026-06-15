@@ -27,7 +27,7 @@ When you are click `sign in` button, the WP device `POST`s `discoveryservice.win
   HomeOperatorNumericName: <Name or empty, if no SIM in the phone>
 }
 ```
-Server should return this: (may not this, idk, not checked)
+Server should return this:
 ```
 <<< 200 OK
 <?xml version="1.0" encoding="utf-8" ?>

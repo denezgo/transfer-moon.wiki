@@ -1,6 +1,6 @@
 you need to make your ca cert trustable for WP
 
-warning: please do not do this if you don't know what do you do
+> **WARNING: please do not do this if you don't know what do you do**
 
 1. Import your certificate on the WP device via "Tap to .pem file > Install"
 2. Get access to WP registry (by loading `(drive letter):\Windows\System32\config\REGISTRY` as hive or using Reigstry app)
@@ -15,4 +15,4 @@ warning: please do not do this if you don't know what do you do
 
 Known issues:
 - `0x806f0002` error after restart/wifi change
-Just reinstall CA using this guide
+  - Just reinstall CA using this guide

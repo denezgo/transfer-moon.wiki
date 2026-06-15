@@ -44,3 +44,6 @@ Server should return this:
 </ClientManifest>
 ```
 (i stealed this from windows 8 discord: https://discord.com/channels/1279105512025362587/1322902402235371562/1503116419825533009)
+
+Then the WP device going to get the device certificate. Read about it [there](https://github.com/denezgo/attempt-to-revive-the-wp-online-services/wiki/Certificates).
+After the certificate get, the WP device going to `login.live.com`

@@ -52,6 +52,6 @@ After the certificate get, the WP device `GET`s login page:
 ```
 After the login, the WP device `POST`s `login.live.com` with SOAP:
 ```
->>> GET login.live.com/RST.srf
+>>> POST login.live.com/RST.srf
 (body i don't remember)
 ```

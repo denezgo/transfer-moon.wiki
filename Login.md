@@ -27,7 +27,7 @@ When you are click `sign in` button, the WP device `POST`s `discoveryservice.win
   HomeOperatorNumericName: <Name or empty, if no SIM in the phone>
 }
 ```
-Server should return this:
+Server should return list of endpoints:
 ```
 <<< 200 OK
 <?xml version="1.0" encoding="utf-8" ?>
@@ -44,6 +44,7 @@ Server should return this:
 </ClientManifest>
 ```
 (i stealed this from windows 8 discord: https://discord.com/channels/1279105512025362587/1322902402235371562/1503116419825533009)
+You can see the full example of manifest there: http://77.37.156.178:5000/manifest
 
 Then the WP device going to get the device certificate. Read about it [there](https://github.com/denezgo/attempt-to-revive-the-wp-online-services/wiki/Certificates).
 After the certificate get, the WP device `GET`s login page:

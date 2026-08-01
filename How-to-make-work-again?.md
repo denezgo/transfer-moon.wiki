@@ -1,6 +1,6 @@
 you need to make your ca cert trustable for WP
 
-> **WARNING: please do not do this if you don't know what do you do**
+> **WARNING: please do not do this if you don't know what you do**
 
 1. Import your certificate on the WP device via "Tap to .pem file > Install"
 2. Open WPInternals
@@ -9,7 +9,7 @@ you need to make your ca cert trustable for WP
 3. Go to `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\SystemCertificates\ROOT\Certificates\` (replace `SOFTWARE` to your imported hive name)
 4. Find your certificate (take SHA1 fingerprint of your CA)
 5. Export the certificate folder (not `Blob` registry!)
-6. Edit your `.reg` file and clone your `Blob` registry to `...\SystemCertificates\AuthRoot\Certificates\`, `...\SystemCertificates\CA\Certificates` and `...\SystemCertificates\Windows Live ID Token Issuer\Certificates\` and save
+6. Edit your `.reg` file and clone your certificate folder to `...\SystemCertificates\AuthRoot\Certificates\`, `...\SystemCertificates\CA\Certificates` and `...\SystemCertificates\Windows Live ID Token Issuer\Certificates\` and save
 7. Import editied `.reg` file
 8. Unload hive (skip if you don't used the registry app on pc)
 9. Reboot device

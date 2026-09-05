@@ -51,6 +51,7 @@ After the certificate get, the WP device `GET`s login page:
 ```
 >>> GET login.live.com/ppsecure/InlineConnect.srf?id=80601&Platform=Phone8.1&mkt=en-US&ctc=0
 ```
+**UPDATE: Now shows `You can't use your Microsoft account here`**
 After the login, the WP device `POST`s `login.live.com` with SOAP:
 ```
 >>> POST login.live.com/RST.srf
